@@ -34,7 +34,7 @@ In Progress..
 
 ## Author
 
-Written by TermVer in 2025 out of personal frustration towards the lack of a similar tool which runs without a costly license on linux.
+Started by TermVer in 2025 out of personal frustration towards the lack of a similar tool which runs without a costly license on linux.
 This project will recieve support and updates for the foreseeable future or atleast until 2030.
 
 You can contacte me via [GitHub](http://github.com/termver).
